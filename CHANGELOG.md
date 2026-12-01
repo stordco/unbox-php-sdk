@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.5.2](https://github.com/stordco/unbox-php-sdk/compare/1.5.1...1.5.2) (2026-12-01)
+
+
+### Miscellaneous
+
+* Remove invalid CodeRabbit incremental_reviews key ([#129](https://github.com/stordco/unbox-php-sdk/issues/129)) ([9e1a6d6](https://github.com/stordco/unbox-php-sdk/commit/9e1a6d627162ad1a8e85dce2f8436604125a5ecf))
+* UN-1963 load AGENTS.md in Claude Code ([#127](https://github.com/stordco/unbox-php-sdk/issues/127)) ([1b2a383](https://github.com/stordco/unbox-php-sdk/commit/1b2a3830a3c0b94acb022c953bbb12d475894099))
+
 ## [1.5.1](https://github.com/stordco/unbox-php-sdk/compare/1.5.0...1.5.1) (2026-11-20)
 
 
