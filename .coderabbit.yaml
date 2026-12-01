@@ -93,7 +93,6 @@ reviews:
 
   auto_review:
     enabled: true
-    incremental_reviews: true
     drafts: true
     ignore_title_keywords:
       - DO NOT MERGE
